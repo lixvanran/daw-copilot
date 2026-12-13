@@ -19,7 +19,7 @@ sys.path.insert(0, str(PLUGIN / "server"))
 from bridge import Bridge, MAX_BYTES
 from demo import arrangement
 from lmms_project import (DawError, ProjectStore, inspect_mmp, make_mmp, normalize_session)
-from lmms_render import RATE, _wave_metrics, doctor, render_wav
+from lmms_render import RATE, _configured_exe, _trusted_exe, _wave_metrics, doctor, locate_lmms, render_wav
 
 
 def sine(midi=69):
@@ -180,6 +180,45 @@ class RenderTests(WorkspaceTest):
             self.assertEqual(doctor()["code"], "UNSUPPORTED_VERSION")
         with patch("lmms_render.locate_lmms", side_effect=DawError("LMMS_NOT_FOUND", "not installed")):
             self.assertFalse(doctor()["render_ready"])
+
+    def test_plugin_config_is_read_defensively(self):
+        data = self.base / "data"
+        data.mkdir()
+        self.assertIsNone(_configured_exe(data))
+        self.assertIsNone(_configured_exe(None))
+        config = data / "config.json"
+        config.write_text(json.dumps({"lmms": "C:/Program Files/LMMS/lmms.exe"}), encoding="utf-8")
+        self.assertEqual(str(_configured_exe(data)), "C:\\Program Files\\LMMS\\lmms.exe")
+        for payload in ('{"lmms": "relative/lmms.exe"}', '{"lmms": 5}', '[]', 'not json', '{"lmms": "' + "x" * 5000 + '"}', '{"lmms": ""}'):
+            with self.subTest(payload=payload[:20]):
+                config.write_text(payload, encoding="utf-8")
+                self.assertIsNone(_configured_exe(data))
+
+    def test_trusted_exe_rejects_anything_but_lmms_exe(self):
+        self.assertIsNone(_trusted_exe(None))
+        self.assertIsNone(_trusted_exe(Path("lmms.exe")))
+        other = self.base / "other.exe"
+        other.write_bytes(b"MZ")
+        self.assertIsNone(_trusted_exe(other))
+        real = self.base / "lmms.exe"
+        real.write_bytes(b"MZ")
+        self.assertEqual(_trusted_exe(real), real.resolve())
+
+    @unittest.skipUnless(sys.platform == "win32", "Windows path resolution")
+    def test_locate_prefers_plugin_config_over_standard_dirs(self):
+        home = self.base / "lmms-home"
+        home.mkdir()
+        exe = home / "lmms.exe"
+        exe.write_bytes(b"MZ")
+        data = self.base / "data"
+        data.mkdir()
+        (data / "config.json").write_text(json.dumps({"lmms": str(exe)}), encoding="utf-8")
+        blank = {"PATH": "", "ProgramW6432": "", "ProgramFiles": "", "ProgramFiles(x86)": "", "LOCALAPPDATA": ""}
+        with patch.dict(os.environ, blank):
+            os.environ.pop("DAW_COPILOT_LMMS", None)
+            self.assertEqual(locate_lmms(None, data), exe.resolve())
+            (data / "config.json").write_text(json.dumps({"lmms": "lmms.exe"}), encoding="utf-8")
+            self.expect("LMMS_NOT_FOUND", locate_lmms, None, data)
 
     def test_lmms_command_and_publish_with_stub(self):
         self.store.create("one", sine())

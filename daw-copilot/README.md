@@ -25,7 +25,15 @@ python -B -m unittest discover -s tests -v
 
 两个样例：`pulse` 是 8 小节电子（半拍主歌转四踩副歌），`rock` 是 16 小节乐队草稿（第 5 小节首次出现主旋律，第 9 小节进入更密的副歌）。编曲写法速查见 `skills/arrange/references/arrangement-cookbook.md`。
 
-非标准路径安装时，可在命令的子命令之前添加 `--lmms` 和可信的 `lmms.exe` 绝对路径，仅在本机显式配置。没有 LMMS 时仍可生成或查看 `.mmp`。可把生成的 `.mmp` 在 LMMS 中手动打开并另存；用户手改后的工程需要在 LMMS 中直接导出，原型不会渲染修改过的文件。
+非标准路径安装时，可在命令的子命令之前添加 `--lmms` 和可信的 `lmms.exe` 绝对路径。客户端里没法加参数，所以改为在插件数据目录写一个 `config.json`：
+
+```json
+{"lmms": "D:/Apps/LMMS/lmms.exe"}
+```
+
+查找顺序是：`--lmms` 参数 → 环境变量 `DAW_COPILOT_LMMS` → 插件数据目录的 `config.json` → `PATH` → `%ProgramFiles%\LMMS` 与 `%LOCALAPPDATA%\Programs\LMMS`。只接受绝对路径且文件名必须是 `lmms.exe`。
+
+没有 LMMS 时仍可生成或查看 `.mmp`。可把生成的 `.mmp` 在 LMMS 中手动打开并另存；用户手改后的工程需要在 LMMS 中直接导出，原型不会渲染修改过的文件。
 
 设置 `DAW_REAL_LMMS` 为可信 `lmms.exe` 的绝对路径后再运行测试，可启用非模拟测试：用 LMMS 渲染四轨样例，并核对独奏 A4 的基频约为 440 Hz。
 

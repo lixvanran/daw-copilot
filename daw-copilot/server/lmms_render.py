@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import math
 import os
 import re
@@ -58,20 +59,69 @@ def _file_version(path):
         return None
 
 
-def locate_lmms(override: Path | None):
+def _trusted_exe(candidate):
+    """Accept only an absolute path to an existing file literally named lmms.exe."""
+    if candidate is None:
+        return None
+    try:
+        if not candidate.is_absolute() or candidate.name.lower() != "lmms.exe" or not candidate.is_file():
+            return None
+        return candidate.resolve(strict=True)
+    except OSError:
+        return None
+
+
+def _configured_exe(data_dir):
+    """Read {"lmms": "<absolute path>"} from the plugin's own data directory."""
+    if data_dir is None:
+        return None
+    try:
+        raw = (Path(data_dir) / "config.json").read_bytes()
+        if len(raw) > 4096:
+            return None
+        data = json.loads(raw.decode("utf-8"))
+    except (OSError, UnicodeError, ValueError):
+        return None
+    value = data.get("lmms") if isinstance(data, dict) else None
+    if not isinstance(value, str) or not value.strip():
+        return None
+    try:
+        path = Path(value.strip())
+    except (OSError, ValueError):
+        return None
+    return path if path.is_absolute() else None
+
+
+def locate_lmms(override: Path | None, data_dir=None):
+    """Resolve lmms.exe: explicit flag, then env, plugin config, PATH, then standard install dirs."""
     if sys.platform != "win32":
         raise DawError("UNSUPPORTED_PLATFORM", "this prototype only enables LMMS rendering on Windows")
     if override is not None:
-        if not override.is_absolute() or override.name.lower() != "lmms.exe" or not override.is_file():
+        exe = _trusted_exe(override)
+        if exe is None:
             raise DawError("INVALID_CONFIGURATION", "--lmms must be the absolute path to a trusted lmms.exe")
-        return override.resolve(strict=True)
+        return exe
+    candidates = []
+    configured = os.environ.get("DAW_COPILOT_LMMS", "").strip()
+    if configured:
+        candidates.append(Path(configured))
+    candidates.append(_configured_exe(data_dir))
+    for folder in os.environ.get("PATH", "").split(os.pathsep):
+        if folder:
+            candidates.append(Path(folder) / "lmms.exe")
     for variable in ("ProgramW6432", "ProgramFiles", "ProgramFiles(x86)"):
         base = os.environ.get(variable)
         if base and Path(base).is_absolute():
-            candidate = Path(base) / "LMMS" / "lmms.exe"
-            if candidate.is_file():
-                return candidate.resolve(strict=True)
-    raise DawError("LMMS_NOT_FOUND", "install official LMMS 1.2.2 or set --lmms locally to its trusted executable")
+            candidates.append(Path(base) / "LMMS" / "lmms.exe")
+    local = os.environ.get("LOCALAPPDATA")
+    if local and Path(local).is_absolute():
+        candidates.append(Path(local) / "Programs" / "LMMS" / "lmms.exe")
+    for candidate in candidates:
+        exe = _trusted_exe(candidate)
+        if exe is not None:
+            return exe
+    raise DawError("LMMS_NOT_FOUND", "install official LMMS 1.2.2, put lmms.exe on PATH, "
+                   "or set {\"lmms\": \"<absolute path>\"} in the plugin data config.json")
 
 
 def _spawn(command, *, timeout, cwd=None, env=None):
@@ -92,9 +142,9 @@ def _env(scratch=None):
     return env
 
 
-def doctor(override=None):
+def doctor(override=None, data_dir=None):
     try:
-        exe = locate_lmms(override)
+        exe = locate_lmms(override, data_dir)
         process = _spawn([str(exe), "--version"], timeout=8, cwd=exe.parent, env=_env())
         if process.returncode != 0:
             raise DawError("LMMS_START_FAILED", f"LMMS version check exited with code {process.returncode}")
@@ -168,7 +218,7 @@ def render_wav(store, project_id, override=None):
     target = directory / f"{project_id}.wav"
     if os.path.lexists(target):
         raise DawError("OUTPUT_EXISTS", "this WAV already exists; create a new project ID for another revision")
-    info = doctor(override)
+    info = doctor(override, store.root.parent)
     if not info["render_ready"]:
         raise DawError(info["code"], info["message"])
     exe = Path(info["executable"])

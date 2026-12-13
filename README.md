@@ -56,6 +56,16 @@ python -B install_daw_copilot.py --apply \
 
 `--apply` 才会写入本地插件市场：先在工作区内校验，再复制成带版本号的独立副本（不删除旧版），最后用 WorkBuddy 自带的 `register_plugin.py` 登记。装完重启客户端，启用并信任 `daw-bridge`——它只在本机跑，不需要账号或密钥。
 
+客户端不会自动扫描市场目录：按官方文档，在插件页点 **+** 添加插件市场地址。
+
+LMMS 装在非默认位置时，在插件数据目录放一个 `config.json`：
+
+```json
+{"lmms": "D:/Apps/LMMS/lmms.exe"}
+```
+
+查找顺序：`--lmms` → `DAW_COPILOT_LMMS` → 插件数据 `config.json` → `PATH` → `%ProgramFiles%\LMMS` → `%LOCALAPPDATA%\Programs\LMMS`。只接受绝对路径且文件名必须是 `lmms.exe`。
+
 ## 命令行
 
 ```bash

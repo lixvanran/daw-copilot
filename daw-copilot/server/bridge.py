@@ -14,7 +14,7 @@ from lmms_project import (DawError, ID_SCHEMA, LMMS_VERSION, MAX_BARS, MAX_BYTES
     PPQ, PRESETS, ProjectStore, SESSION_SCHEMA, object_schema, validate)
 from lmms_render import doctor, render_wav
 
-VERSION = "1.0.0-beta.3"
+VERSION = "1.0.0-beta.4"
 PROTOCOL_VERSIONS = ("2026-07-28", "2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05")
 
 EMPTY = object_schema({})
@@ -74,7 +74,7 @@ class Bridge:
             case "lmms_capabilities":
                 return capabilities()
             case "lmms_doctor":
-                return doctor(self.override)
+                return doctor(self.override, self.store.root.parent)
             case "lmms_create_project":
                 return self.store.create(checked["project_id"], checked["session"])
             case "lmms_inspect_project":
@@ -192,7 +192,7 @@ def main(argv=None):
             Bridge(store, args.lmms).serve(sys.stdin.buffer, sys.stdout.buffer)
             return 0
         if args.action == "doctor":
-            result = doctor(args.lmms)
+            result = doctor(args.lmms, store.root.parent)
             _print(result)
             return 0 if result["render_ready"] else 1
         if args.action == "demo":
