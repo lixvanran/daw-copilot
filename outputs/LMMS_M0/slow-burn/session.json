@@ -1,0 +1,1202 @@
+{
+  "schema_version": 1,
+  "session": {
+    "title": "慢燃 / Slow Burn",
+    "bpm": 96,
+    "bars": 16,
+    "master_volume": 62,
+    "tracks": [
+      {
+        "name": "底鼓 · Kick",
+        "instrument": "kick",
+        "volume": 42,
+        "pan": 0,
+        "notes": [
+          {
+            "tick": 0,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 96,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 192,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 288,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 384,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 480,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 576,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 672,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 768,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 864,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 960,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 1056,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 1152,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 1248,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 1344,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 1440,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 1536,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 1584,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 1632,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 1680,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 1728,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 1776,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 1824,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 1872,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 1920,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 1968,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2016,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2064,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2112,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 2160,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2208,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2256,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2304,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 2352,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2400,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2448,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2496,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 2544,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2592,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2640,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2688,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 2736,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2784,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2832,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2880,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 106
+          },
+          {
+            "tick": 2928,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 2976,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          },
+          {
+            "tick": 3024,
+            "duration": 18,
+            "midi": 36,
+            "velocity": 88
+          }
+        ]
+      },
+      {
+        "name": "贝斯 · Bass",
+        "instrument": "bass",
+        "volume": 37,
+        "pan": 0,
+        "notes": [
+          {
+            "tick": 0,
+            "duration": 90,
+            "midi": 40,
+            "velocity": 98
+          },
+          {
+            "tick": 96,
+            "duration": 90,
+            "midi": 40,
+            "velocity": 92
+          },
+          {
+            "tick": 192,
+            "duration": 90,
+            "midi": 36,
+            "velocity": 98
+          },
+          {
+            "tick": 288,
+            "duration": 90,
+            "midi": 36,
+            "velocity": 92
+          },
+          {
+            "tick": 384,
+            "duration": 90,
+            "midi": 43,
+            "velocity": 98
+          },
+          {
+            "tick": 480,
+            "duration": 90,
+            "midi": 43,
+            "velocity": 92
+          },
+          {
+            "tick": 576,
+            "duration": 90,
+            "midi": 38,
+            "velocity": 98
+          },
+          {
+            "tick": 672,
+            "duration": 90,
+            "midi": 38,
+            "velocity": 92
+          },
+          {
+            "tick": 768,
+            "duration": 90,
+            "midi": 40,
+            "velocity": 98
+          },
+          {
+            "tick": 864,
+            "duration": 90,
+            "midi": 40,
+            "velocity": 92
+          },
+          {
+            "tick": 960,
+            "duration": 90,
+            "midi": 36,
+            "velocity": 98
+          },
+          {
+            "tick": 1056,
+            "duration": 90,
+            "midi": 36,
+            "velocity": 92
+          },
+          {
+            "tick": 1152,
+            "duration": 90,
+            "midi": 43,
+            "velocity": 98
+          },
+          {
+            "tick": 1248,
+            "duration": 90,
+            "midi": 43,
+            "velocity": 92
+          },
+          {
+            "tick": 1344,
+            "duration": 90,
+            "midi": 38,
+            "velocity": 98
+          },
+          {
+            "tick": 1440,
+            "duration": 90,
+            "midi": 38,
+            "velocity": 92
+          },
+          {
+            "tick": 1536,
+            "duration": 45,
+            "midi": 40,
+            "velocity": 104
+          },
+          {
+            "tick": 1584,
+            "duration": 45,
+            "midi": 47,
+            "velocity": 92
+          },
+          {
+            "tick": 1632,
+            "duration": 45,
+            "midi": 40,
+            "velocity": 100
+          },
+          {
+            "tick": 1680,
+            "duration": 42,
+            "midi": 52,
+            "velocity": 94
+          },
+          {
+            "tick": 1728,
+            "duration": 45,
+            "midi": 36,
+            "velocity": 104
+          },
+          {
+            "tick": 1776,
+            "duration": 45,
+            "midi": 43,
+            "velocity": 92
+          },
+          {
+            "tick": 1824,
+            "duration": 45,
+            "midi": 36,
+            "velocity": 100
+          },
+          {
+            "tick": 1872,
+            "duration": 42,
+            "midi": 48,
+            "velocity": 94
+          },
+          {
+            "tick": 1920,
+            "duration": 45,
+            "midi": 43,
+            "velocity": 104
+          },
+          {
+            "tick": 1968,
+            "duration": 45,
+            "midi": 50,
+            "velocity": 92
+          },
+          {
+            "tick": 2016,
+            "duration": 45,
+            "midi": 43,
+            "velocity": 100
+          },
+          {
+            "tick": 2064,
+            "duration": 42,
+            "midi": 55,
+            "velocity": 94
+          },
+          {
+            "tick": 2112,
+            "duration": 45,
+            "midi": 38,
+            "velocity": 104
+          },
+          {
+            "tick": 2160,
+            "duration": 45,
+            "midi": 45,
+            "velocity": 92
+          },
+          {
+            "tick": 2208,
+            "duration": 45,
+            "midi": 38,
+            "velocity": 100
+          },
+          {
+            "tick": 2256,
+            "duration": 42,
+            "midi": 50,
+            "velocity": 94
+          },
+          {
+            "tick": 2304,
+            "duration": 45,
+            "midi": 40,
+            "velocity": 104
+          },
+          {
+            "tick": 2352,
+            "duration": 45,
+            "midi": 47,
+            "velocity": 92
+          },
+          {
+            "tick": 2400,
+            "duration": 45,
+            "midi": 40,
+            "velocity": 100
+          },
+          {
+            "tick": 2448,
+            "duration": 42,
+            "midi": 52,
+            "velocity": 94
+          },
+          {
+            "tick": 2496,
+            "duration": 45,
+            "midi": 36,
+            "velocity": 104
+          },
+          {
+            "tick": 2544,
+            "duration": 45,
+            "midi": 43,
+            "velocity": 92
+          },
+          {
+            "tick": 2592,
+            "duration": 45,
+            "midi": 36,
+            "velocity": 100
+          },
+          {
+            "tick": 2640,
+            "duration": 42,
+            "midi": 48,
+            "velocity": 94
+          },
+          {
+            "tick": 2688,
+            "duration": 45,
+            "midi": 43,
+            "velocity": 104
+          },
+          {
+            "tick": 2736,
+            "duration": 45,
+            "midi": 50,
+            "velocity": 92
+          },
+          {
+            "tick": 2784,
+            "duration": 45,
+            "midi": 43,
+            "velocity": 100
+          },
+          {
+            "tick": 2832,
+            "duration": 42,
+            "midi": 55,
+            "velocity": 94
+          },
+          {
+            "tick": 2880,
+            "duration": 45,
+            "midi": 38,
+            "velocity": 104
+          },
+          {
+            "tick": 2928,
+            "duration": 45,
+            "midi": 45,
+            "velocity": 92
+          },
+          {
+            "tick": 2976,
+            "duration": 45,
+            "midi": 38,
+            "velocity": 100
+          },
+          {
+            "tick": 3024,
+            "duration": 42,
+            "midi": 50,
+            "velocity": 94
+          }
+        ]
+      },
+      {
+        "name": "铺底 · Chords",
+        "instrument": "pad",
+        "volume": 29,
+        "pan": -18,
+        "notes": [
+          {
+            "tick": 0,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 56
+          },
+          {
+            "tick": 3,
+            "duration": 177,
+            "midi": 59,
+            "velocity": 60
+          },
+          {
+            "tick": 6,
+            "duration": 174,
+            "midi": 64,
+            "velocity": 64
+          },
+          {
+            "tick": 192,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 56
+          },
+          {
+            "tick": 195,
+            "duration": 177,
+            "midi": 60,
+            "velocity": 60
+          },
+          {
+            "tick": 198,
+            "duration": 174,
+            "midi": 64,
+            "velocity": 64
+          },
+          {
+            "tick": 384,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 56
+          },
+          {
+            "tick": 387,
+            "duration": 177,
+            "midi": 59,
+            "velocity": 60
+          },
+          {
+            "tick": 390,
+            "duration": 174,
+            "midi": 62,
+            "velocity": 64
+          },
+          {
+            "tick": 576,
+            "duration": 180,
+            "midi": 57,
+            "velocity": 56
+          },
+          {
+            "tick": 579,
+            "duration": 177,
+            "midi": 62,
+            "velocity": 60
+          },
+          {
+            "tick": 582,
+            "duration": 174,
+            "midi": 66,
+            "velocity": 64
+          },
+          {
+            "tick": 768,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 56
+          },
+          {
+            "tick": 771,
+            "duration": 177,
+            "midi": 59,
+            "velocity": 60
+          },
+          {
+            "tick": 774,
+            "duration": 174,
+            "midi": 64,
+            "velocity": 64
+          },
+          {
+            "tick": 960,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 56
+          },
+          {
+            "tick": 963,
+            "duration": 177,
+            "midi": 60,
+            "velocity": 60
+          },
+          {
+            "tick": 966,
+            "duration": 174,
+            "midi": 64,
+            "velocity": 64
+          },
+          {
+            "tick": 1152,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 56
+          },
+          {
+            "tick": 1155,
+            "duration": 177,
+            "midi": 59,
+            "velocity": 60
+          },
+          {
+            "tick": 1158,
+            "duration": 174,
+            "midi": 62,
+            "velocity": 64
+          },
+          {
+            "tick": 1344,
+            "duration": 180,
+            "midi": 57,
+            "velocity": 56
+          },
+          {
+            "tick": 1347,
+            "duration": 177,
+            "midi": 62,
+            "velocity": 60
+          },
+          {
+            "tick": 1350,
+            "duration": 174,
+            "midi": 66,
+            "velocity": 64
+          },
+          {
+            "tick": 1536,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 68
+          },
+          {
+            "tick": 1539,
+            "duration": 177,
+            "midi": 59,
+            "velocity": 72
+          },
+          {
+            "tick": 1542,
+            "duration": 174,
+            "midi": 64,
+            "velocity": 76
+          },
+          {
+            "tick": 1728,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 68
+          },
+          {
+            "tick": 1731,
+            "duration": 177,
+            "midi": 60,
+            "velocity": 72
+          },
+          {
+            "tick": 1734,
+            "duration": 174,
+            "midi": 64,
+            "velocity": 76
+          },
+          {
+            "tick": 1920,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 68
+          },
+          {
+            "tick": 1923,
+            "duration": 177,
+            "midi": 59,
+            "velocity": 72
+          },
+          {
+            "tick": 1926,
+            "duration": 174,
+            "midi": 62,
+            "velocity": 76
+          },
+          {
+            "tick": 2112,
+            "duration": 180,
+            "midi": 57,
+            "velocity": 68
+          },
+          {
+            "tick": 2115,
+            "duration": 177,
+            "midi": 62,
+            "velocity": 72
+          },
+          {
+            "tick": 2118,
+            "duration": 174,
+            "midi": 66,
+            "velocity": 76
+          },
+          {
+            "tick": 2304,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 68
+          },
+          {
+            "tick": 2307,
+            "duration": 177,
+            "midi": 59,
+            "velocity": 72
+          },
+          {
+            "tick": 2310,
+            "duration": 174,
+            "midi": 64,
+            "velocity": 76
+          },
+          {
+            "tick": 2496,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 68
+          },
+          {
+            "tick": 2499,
+            "duration": 177,
+            "midi": 60,
+            "velocity": 72
+          },
+          {
+            "tick": 2502,
+            "duration": 174,
+            "midi": 64,
+            "velocity": 76
+          },
+          {
+            "tick": 2688,
+            "duration": 180,
+            "midi": 55,
+            "velocity": 68
+          },
+          {
+            "tick": 2691,
+            "duration": 177,
+            "midi": 59,
+            "velocity": 72
+          },
+          {
+            "tick": 2694,
+            "duration": 174,
+            "midi": 62,
+            "velocity": 76
+          },
+          {
+            "tick": 2880,
+            "duration": 180,
+            "midi": 57,
+            "velocity": 68
+          },
+          {
+            "tick": 2883,
+            "duration": 177,
+            "midi": 62,
+            "velocity": 72
+          },
+          {
+            "tick": 2886,
+            "duration": 174,
+            "midi": 66,
+            "velocity": 76
+          }
+        ]
+      },
+      {
+        "name": "主旋律 · Lead",
+        "instrument": "lead",
+        "volume": 31,
+        "pan": 14,
+        "notes": [
+          {
+            "tick": 768,
+            "duration": 36,
+            "midi": 76,
+            "velocity": 94
+          },
+          {
+            "tick": 816,
+            "duration": 36,
+            "midi": 79,
+            "velocity": 86
+          },
+          {
+            "tick": 864,
+            "duration": 24,
+            "midi": 83,
+            "velocity": 98
+          },
+          {
+            "tick": 912,
+            "duration": 42,
+            "midi": 81,
+            "velocity": 88
+          },
+          {
+            "tick": 960,
+            "duration": 36,
+            "midi": 76,
+            "velocity": 94
+          },
+          {
+            "tick": 1008,
+            "duration": 36,
+            "midi": 79,
+            "velocity": 86
+          },
+          {
+            "tick": 1056,
+            "duration": 24,
+            "midi": 83,
+            "velocity": 98
+          },
+          {
+            "tick": 1104,
+            "duration": 42,
+            "midi": 81,
+            "velocity": 88
+          },
+          {
+            "tick": 1152,
+            "duration": 36,
+            "midi": 76,
+            "velocity": 94
+          },
+          {
+            "tick": 1200,
+            "duration": 36,
+            "midi": 79,
+            "velocity": 86
+          },
+          {
+            "tick": 1248,
+            "duration": 24,
+            "midi": 83,
+            "velocity": 98
+          },
+          {
+            "tick": 1296,
+            "duration": 42,
+            "midi": 81,
+            "velocity": 88
+          },
+          {
+            "tick": 1344,
+            "duration": 36,
+            "midi": 76,
+            "velocity": 94
+          },
+          {
+            "tick": 1392,
+            "duration": 36,
+            "midi": 79,
+            "velocity": 86
+          },
+          {
+            "tick": 1440,
+            "duration": 24,
+            "midi": 83,
+            "velocity": 98
+          },
+          {
+            "tick": 1488,
+            "duration": 42,
+            "midi": 81,
+            "velocity": 88
+          },
+          {
+            "tick": 1536,
+            "duration": 30,
+            "midi": 79,
+            "velocity": 104
+          },
+          {
+            "tick": 1572,
+            "duration": 30,
+            "midi": 83,
+            "velocity": 96
+          },
+          {
+            "tick": 1620,
+            "duration": 24,
+            "midi": 81,
+            "velocity": 106
+          },
+          {
+            "tick": 1656,
+            "duration": 60,
+            "midi": 84,
+            "velocity": 94
+          },
+          {
+            "tick": 1728,
+            "duration": 30,
+            "midi": 79,
+            "velocity": 104
+          },
+          {
+            "tick": 1764,
+            "duration": 30,
+            "midi": 83,
+            "velocity": 96
+          },
+          {
+            "tick": 1812,
+            "duration": 24,
+            "midi": 81,
+            "velocity": 106
+          },
+          {
+            "tick": 1848,
+            "duration": 60,
+            "midi": 84,
+            "velocity": 94
+          },
+          {
+            "tick": 1920,
+            "duration": 30,
+            "midi": 79,
+            "velocity": 104
+          },
+          {
+            "tick": 1956,
+            "duration": 30,
+            "midi": 83,
+            "velocity": 96
+          },
+          {
+            "tick": 2004,
+            "duration": 24,
+            "midi": 81,
+            "velocity": 106
+          },
+          {
+            "tick": 2040,
+            "duration": 60,
+            "midi": 84,
+            "velocity": 94
+          },
+          {
+            "tick": 2112,
+            "duration": 30,
+            "midi": 79,
+            "velocity": 104
+          },
+          {
+            "tick": 2148,
+            "duration": 30,
+            "midi": 83,
+            "velocity": 96
+          },
+          {
+            "tick": 2196,
+            "duration": 24,
+            "midi": 81,
+            "velocity": 106
+          },
+          {
+            "tick": 2232,
+            "duration": 60,
+            "midi": 84,
+            "velocity": 94
+          },
+          {
+            "tick": 2304,
+            "duration": 30,
+            "midi": 79,
+            "velocity": 104
+          },
+          {
+            "tick": 2340,
+            "duration": 30,
+            "midi": 83,
+            "velocity": 96
+          },
+          {
+            "tick": 2388,
+            "duration": 24,
+            "midi": 81,
+            "velocity": 106
+          },
+          {
+            "tick": 2424,
+            "duration": 60,
+            "midi": 84,
+            "velocity": 94
+          },
+          {
+            "tick": 2496,
+            "duration": 30,
+            "midi": 79,
+            "velocity": 104
+          },
+          {
+            "tick": 2532,
+            "duration": 30,
+            "midi": 83,
+            "velocity": 96
+          },
+          {
+            "tick": 2580,
+            "duration": 24,
+            "midi": 81,
+            "velocity": 106
+          },
+          {
+            "tick": 2616,
+            "duration": 60,
+            "midi": 84,
+            "velocity": 94
+          },
+          {
+            "tick": 2688,
+            "duration": 30,
+            "midi": 79,
+            "velocity": 104
+          },
+          {
+            "tick": 2724,
+            "duration": 30,
+            "midi": 83,
+            "velocity": 96
+          },
+          {
+            "tick": 2772,
+            "duration": 24,
+            "midi": 81,
+            "velocity": 106
+          },
+          {
+            "tick": 2808,
+            "duration": 60,
+            "midi": 84,
+            "velocity": 94
+          },
+          {
+            "tick": 2880,
+            "duration": 30,
+            "midi": 79,
+            "velocity": 104
+          },
+          {
+            "tick": 2916,
+            "duration": 30,
+            "midi": 83,
+            "velocity": 96
+          },
+          {
+            "tick": 2964,
+            "duration": 24,
+            "midi": 81,
+            "velocity": 106
+          },
+          {
+            "tick": 3000,
+            "duration": 60,
+            "midi": 84,
+            "velocity": 94
+          },
+          {
+            "tick": 3048,
+            "duration": 23,
+            "midi": 81,
+            "velocity": 100
+          }
+        ]
+      }
+    ]
+  },
+  "mmp_sha256": "28fb56e80ac8939c5639628a6b30058629665879161d3f73fa3fb6caa8ee7c7c"
+}

@@ -1,0 +1,22 @@
+# Scratch and local runtime (downloaded installers, extracted apps)
+work/
+daw-copilot/local-projects/
+**/local-projects/
+
+# WorkBuddy internal state
+.workbuddy-ai/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Rendered audio: reproducible with LMMS, too large for git
+outputs/**/*.wav
+*.wav
+
+# Download leftovers
+*.part
+*.msi
+*.7z
+*.zip

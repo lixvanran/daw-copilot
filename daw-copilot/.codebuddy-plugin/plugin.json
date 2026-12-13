@@ -1,0 +1,37 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "daw-copilot",
+  "version": "1.0.0-beta.3",
+  "description": "用 WorkBuddy 创建可编辑的 LMMS 编曲工程并在本机导出 WAV。",
+  "keywords": ["lmms", "daw", "midi", "arrangement"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "LMMS 编曲助手",
+          "en": "LMMS Arrangement Assistant"
+        },
+        "description": {
+          "zh": "从编曲结构生成可编辑的 LMMS 工程，并用本机 LMMS 导出试听 WAV。",
+          "en": "Create editable LMMS arrangements and render preview WAVs locally."
+        }
+      },
+      "connectors": [
+        {
+          "id": "daw-copilot.daw-bridge",
+          "name": "daw-bridge",
+          "displayName": {
+            "zh": "本机 LMMS 工程连接器",
+            "en": "Local LMMS Bridge"
+          },
+          "description": {
+            "zh": "在专用项目目录创建和读取工程，调用本机 LMMS 渲染。",
+            "en": "Create and inspect projects in private storage and render with local LMMS."
+          },
+          "provider": "local-lmms"
+        }
+      ]
+    }
+  }
+}
