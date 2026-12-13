@@ -23,6 +23,17 @@
 |---|---|---:|---:|---:|
 | `night-pulse` | 128 BPM / 8 小节 / 4 轨电子 | 16.869 s | −20.68 dBFS | −7.43 dBFS |
 | `slow-burn` | 96 BPM / 16 小节 / 4 轨乐队 | 42.498 s | −19.80 dBFS | −7.91 dBFS |
+| `lo-fi-draft` | 84 BPM / 12 小节 / 4 轨 lo-fi | 37.140 s | −21.36 dBFS | −9.36 dBFS |
+
+`lo-fi-draft` 不是预设样例：它是按一句新需求（84 BPM、12 小节、A 小调、四轨、后半段进主旋律）现场写出的编配，经**已安装的**连接器走完「环境检测 → 新建 → 回读 → 渲染」，可以当作端到端证据。复现：
+
+```bash
+python tools/e2e_local.py --root outputs/LMMS_M0 \
+    --session outputs/LMMS_M0/lo-fi-draft.session.json \
+    --lmms <lmms.exe> --project-id check-01
+```
+
+失败路径也在同一份安装上验过：手改工程 → `PROJECT_CHANGED` 且不产出 WAV；`../escape` → `INVALID_ARGUMENT`；不存在的 ID → `PROJECT_NOT_FOUND`。
 
 独奏 A4 在一秒窗内零交叉计数约 439 Hz（验收区间 440 ± 2 Hz）。
 
@@ -99,6 +110,7 @@ outputs/
 ├── 编曲软件控制插件_开发计划_v1.md      里程碑与验收
 ├── 目标DAW选型_LMMS.md                 选型取舍
 └── LMMS_M0/                           实测工程（WAV 未入库）
+tools/e2e_local.py                     端到端检查：已安装连接器 → 真实 LMMS
 ```
 
 ## 后续

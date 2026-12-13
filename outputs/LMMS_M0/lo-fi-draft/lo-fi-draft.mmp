@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE lmms-project>
+<lmms-project version="1.0" type="song" creator="LMMS" creatorversion="1.2.2">
+  <head bpm="84" timesig_numerator="4" timesig_denominator="4" mastervol="62" masterpitch="0" />
+  <song>
+    <trackcontainer type="song">
+      <track type="0" name="底鼓 · Kick" muted="0" solo="0">
+        <instrumenttrack vol="40" pan="0" basenote="57">
+          <instrument name="kicker">
+            <kicker version="1" startfreq="138" endfreq="43" decay="175" dist="0.8" distend="0.8" gain="0.95" env="0.24" noise="0" click="0.2" slope="0.09" startnote="0" endnote="0" />
+          </instrument>
+        </instrumenttrack>
+        <pattern type="1" name="底鼓 · Kick" pos="0" muted="0" steps="16">
+          <note key="24" pos="0" len="24" vol="80" pan="0" />
+          <note key="24" pos="96" len="24" vol="69" pan="0" />
+          <note key="24" pos="192" len="24" vol="80" pan="0" />
+          <note key="24" pos="288" len="24" vol="69" pan="0" />
+          <note key="24" pos="384" len="24" vol="80" pan="0" />
+          <note key="24" pos="480" len="24" vol="69" pan="0" />
+          <note key="24" pos="576" len="24" vol="80" pan="0" />
+          <note key="24" pos="672" len="24" vol="69" pan="0" />
+          <note key="24" pos="768" len="24" vol="80" pan="0" />
+          <note key="24" pos="864" len="24" vol="69" pan="0" />
+          <note key="24" pos="960" len="24" vol="80" pan="0" />
+          <note key="24" pos="1056" len="24" vol="69" pan="0" />
+          <note key="24" pos="1152" len="24" vol="80" pan="0" />
+          <note key="24" pos="1200" len="24" vol="69" pan="0" />
+          <note key="24" pos="1248" len="24" vol="69" pan="0" />
+          <note key="24" pos="1344" len="24" vol="80" pan="0" />
+          <note key="24" pos="1392" len="24" vol="69" pan="0" />
+          <note key="24" pos="1440" len="24" vol="69" pan="0" />
+          <note key="24" pos="1536" len="24" vol="80" pan="0" />
+          <note key="24" pos="1584" len="24" vol="69" pan="0" />
+          <note key="24" pos="1632" len="24" vol="69" pan="0" />
+          <note key="24" pos="1728" len="24" vol="80" pan="0" />
+          <note key="24" pos="1776" len="24" vol="69" pan="0" />
+          <note key="24" pos="1824" len="24" vol="69" pan="0" />
+          <note key="24" pos="1920" len="24" vol="80" pan="0" />
+          <note key="24" pos="1968" len="24" vol="69" pan="0" />
+          <note key="24" pos="2016" len="24" vol="69" pan="0" />
+          <note key="24" pos="2112" len="24" vol="80" pan="0" />
+          <note key="24" pos="2160" len="24" vol="69" pan="0" />
+          <note key="24" pos="2208" len="24" vol="69" pan="0" />
+        </pattern>
+      </track>
+      <track type="0" name="贝斯 · Bass" muted="0" solo="0">
+        <instrumenttrack vol="35" pan="0" basenote="57">
+          <instrument name="tripleoscillator">
+            <tripleoscillator modalgo1="2" modalgo2="2" modalgo3="2" wavetype0="0" vol0="64" coarse0="0" finel0="0" finer0="0" pan0="0" wavetype1="1" vol1="12" coarse1="0" finel1="0" finer1="0" pan1="0" wavetype2="0" vol2="0" coarse2="0" finel2="0" finer2="0" pan2="0" />
+          </instrument>
+        </instrumenttrack>
+        <pattern type="1" name="贝斯 · Bass" pos="0" muted="0" steps="16">
+          <note key="33" pos="0" len="84" vol="74" pan="0" />
+          <note key="33" pos="96" len="78" vol="69" pan="0" />
+          <note key="29" pos="192" len="84" vol="74" pan="0" />
+          <note key="29" pos="288" len="78" vol="69" pan="0" />
+          <note key="36" pos="384" len="84" vol="74" pan="0" />
+          <note key="36" pos="480" len="78" vol="69" pan="0" />
+          <note key="31" pos="576" len="84" vol="74" pan="0" />
+          <note key="31" pos="672" len="78" vol="69" pan="0" />
+          <note key="33" pos="768" len="84" vol="74" pan="0" />
+          <note key="33" pos="864" len="78" vol="69" pan="0" />
+          <note key="29" pos="960" len="84" vol="74" pan="0" />
+          <note key="29" pos="1056" len="78" vol="69" pan="0" />
+          <note key="36" pos="1152" len="84" vol="74" pan="0" />
+          <note key="36" pos="1248" len="78" vol="69" pan="0" />
+          <note key="31" pos="1344" len="84" vol="74" pan="0" />
+          <note key="38" pos="1440" len="78" vol="69" pan="0" />
+          <note key="33" pos="1536" len="84" vol="74" pan="0" />
+          <note key="33" pos="1632" len="78" vol="69" pan="0" />
+          <note key="29" pos="1728" len="84" vol="74" pan="0" />
+          <note key="29" pos="1824" len="78" vol="69" pan="0" />
+          <note key="36" pos="1920" len="84" vol="74" pan="0" />
+          <note key="36" pos="2016" len="78" vol="69" pan="0" />
+          <note key="31" pos="2112" len="84" vol="74" pan="0" />
+          <note key="31" pos="2208" len="78" vol="69" pan="0" />
+        </pattern>
+      </track>
+      <track type="0" name="铺底 · Chords" muted="0" solo="0">
+        <instrumenttrack vol="27" pan="-20" basenote="57">
+          <instrument name="tripleoscillator">
+            <tripleoscillator modalgo1="2" modalgo2="2" modalgo3="2" wavetype0="1" vol0="36" coarse0="0" finel0="0" finer0="0" pan0="0" wavetype1="0" vol1="16" coarse1="0" finel1="0" finer1="0" pan1="0" wavetype2="0" vol2="0" coarse2="0" finel2="0" finer2="0" pan2="0" />
+          </instrument>
+        </instrumenttrack>
+        <pattern type="1" name="铺底 · Chords" pos="0" muted="0" steps="16">
+          <note key="45" pos="0" len="186" vol="44" pan="0" />
+          <note key="48" pos="3" len="183" vol="47" pan="0" />
+          <note key="52" pos="6" len="180" vol="50" pan="0" />
+          <note key="45" pos="192" len="186" vol="44" pan="0" />
+          <note key="48" pos="195" len="183" vol="47" pan="0" />
+          <note key="53" pos="198" len="180" vol="50" pan="0" />
+          <note key="43" pos="384" len="186" vol="44" pan="0" />
+          <note key="48" pos="387" len="183" vol="47" pan="0" />
+          <note key="52" pos="390" len="180" vol="50" pan="0" />
+          <note key="43" pos="576" len="186" vol="44" pan="0" />
+          <note key="47" pos="579" len="183" vol="47" pan="0" />
+          <note key="50" pos="582" len="180" vol="50" pan="0" />
+          <note key="45" pos="768" len="186" vol="44" pan="0" />
+          <note key="48" pos="771" len="183" vol="47" pan="0" />
+          <note key="52" pos="774" len="180" vol="50" pan="0" />
+          <note key="45" pos="960" len="186" vol="44" pan="0" />
+          <note key="48" pos="963" len="183" vol="47" pan="0" />
+          <note key="53" pos="966" len="180" vol="50" pan="0" />
+          <note key="43" pos="1152" len="186" vol="44" pan="0" />
+          <note key="48" pos="1155" len="183" vol="47" pan="0" />
+          <note key="52" pos="1158" len="180" vol="50" pan="0" />
+          <note key="43" pos="1344" len="186" vol="44" pan="0" />
+          <note key="47" pos="1347" len="183" vol="47" pan="0" />
+          <note key="50" pos="1350" len="180" vol="50" pan="0" />
+          <note key="45" pos="1536" len="186" vol="44" pan="0" />
+          <note key="48" pos="1539" len="183" vol="47" pan="0" />
+          <note key="52" pos="1542" len="180" vol="50" pan="0" />
+          <note key="45" pos="1728" len="186" vol="44" pan="0" />
+          <note key="48" pos="1731" len="183" vol="47" pan="0" />
+          <note key="53" pos="1734" len="180" vol="50" pan="0" />
+          <note key="43" pos="1920" len="186" vol="44" pan="0" />
+          <note key="48" pos="1923" len="183" vol="47" pan="0" />
+          <note key="52" pos="1926" len="180" vol="50" pan="0" />
+          <note key="43" pos="2112" len="186" vol="44" pan="0" />
+          <note key="47" pos="2115" len="183" vol="47" pan="0" />
+          <note key="50" pos="2118" len="180" vol="50" pan="0" />
+        </pattern>
+      </track>
+      <track type="0" name="主旋律 · Lead" muted="0" solo="0">
+        <instrumenttrack vol="30" pan="16" basenote="57">
+          <instrument name="tripleoscillator">
+            <tripleoscillator modalgo1="2" modalgo2="2" modalgo3="2" wavetype0="1" vol0="55" coarse0="0" finel0="0" finer0="0" pan0="0" wavetype1="0" vol1="12" coarse1="12" finel1="0" finer1="0" pan1="0" wavetype2="0" vol2="0" coarse2="0" finel2="0" finer2="0" pan2="0" />
+          </instrument>
+        </instrumenttrack>
+        <pattern type="1" name="主旋律 · Lead" pos="0" muted="0" steps="16">
+          <note key="64" pos="792" len="36" vol="72" pan="0" />
+          <note key="67" pos="840" len="30" vol="66" pan="0" />
+          <note key="69" pos="888" len="54" vol="76" pan="0" />
+          <note key="65" pos="984" len="36" vol="72" pan="0" />
+          <note key="69" pos="1032" len="30" vol="66" pan="0" />
+          <note key="72" pos="1080" len="54" vol="76" pan="0" />
+          <note key="67" pos="1176" len="36" vol="72" pan="0" />
+          <note key="64" pos="1224" len="30" vol="66" pan="0" />
+          <note key="72" pos="1272" len="54" vol="76" pan="0" />
+          <note key="62" pos="1368" len="36" vol="72" pan="0" />
+          <note key="67" pos="1416" len="30" vol="66" pan="0" />
+          <note key="71" pos="1464" len="54" vol="76" pan="0" />
+          <note key="64" pos="1560" len="36" vol="72" pan="0" />
+          <note key="67" pos="1608" len="30" vol="66" pan="0" />
+          <note key="69" pos="1656" len="54" vol="76" pan="0" />
+          <note key="65" pos="1752" len="36" vol="72" pan="0" />
+          <note key="69" pos="1800" len="30" vol="66" pan="0" />
+          <note key="72" pos="1848" len="54" vol="76" pan="0" />
+          <note key="67" pos="1944" len="36" vol="72" pan="0" />
+          <note key="64" pos="1992" len="30" vol="66" pan="0" />
+          <note key="72" pos="2040" len="54" vol="76" pan="0" />
+          <note key="62" pos="2136" len="36" vol="72" pan="0" />
+          <note key="67" pos="2184" len="30" vol="66" pan="0" />
+          <note key="71" pos="2232" len="54" vol="76" pan="0" />
+        </pattern>
+      </track>
+    </trackcontainer>
+  </song>
+</lmms-project>
