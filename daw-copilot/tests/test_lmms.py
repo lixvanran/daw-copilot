@@ -187,8 +187,9 @@ class RenderTests(WorkspaceTest):
         self.assertIsNone(_configured_exe(data))
         self.assertIsNone(_configured_exe(None))
         config = data / "config.json"
-        config.write_text(json.dumps({"lmms": "C:/Program Files/LMMS/lmms.exe"}), encoding="utf-8")
-        self.assertEqual(str(_configured_exe(data)), "C:\\Program Files\\LMMS\\lmms.exe")
+        exe = self.base / "LMMS" / "lmms.exe"
+        config.write_text(json.dumps({"lmms": str(exe)}), encoding="utf-8")
+        self.assertEqual(_configured_exe(data), exe)
         for payload in ('{"lmms": "relative/lmms.exe"}', '{"lmms": 5}', '[]', 'not json', '{"lmms": "' + "x" * 5000 + '"}', '{"lmms": ""}'):
             with self.subTest(payload=payload[:20]):
                 config.write_text(payload, encoding="utf-8")
